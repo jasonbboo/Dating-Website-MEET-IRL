@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dating App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="topnav">
+      <a class="nav-link active" href="#" data-section="home">Home</a>
+      <a class="nav-link" href="#" data-section="login">Login</a>
+      <a class="nav-link" href="#" data-section="messages">Messages</a>
+      <a class="nav-link" href="#" data-section="profile">Profile & Filters</a>
+      <a class="logout-link" href="#" id="logout-button">Log Out</a>
+    </div>
+
+    <!-- Home Section - Landing Page -->
+    <section id="home-section" class="content-section active-section">
+      <div class="landing-page">
+        <div class="landing-hero">
+          <h1 class="landing-title">Find Your Perfect Match</h1>
+          <p class="landing-subtitle">Connect with people who share your interests and values</p>
+          <div class="landing-cta">
+            <a href="#" class="button landing-button" data-section="profile">Create Your Profile</a>
+            <a href="#" class="button landing-button-secondary" data-section="messages">Start Messaging</a>
+          </div>
+        </div>
+
+        <div class="landing-features">
+          <div class="feature-card">
+            <div class="feature-icon">💕</div>
+            <h3>Real Connections</h3>
+            <p>Meet genuine people looking for meaningful relationships</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Smart Matching</h3>
+            <p>Our advanced filters help you find exactly what you're looking for</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Safe & Secure</h3>
+            <p>Your privacy and safety are our top priorities</p>
+          </div>
+        </div>
+
+        <div class="landing-stats">
+          <div class="stat-item">
+            <div class="stat-number">10K+</div>
+            <div class="stat-label">Active Members</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Matches Daily</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">95%</div>
+            <div class="stat-label">Success Rate</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Login Section -->
+    <section id="login-section" class="content-section">
+      <div class="login-container">
+        <div class="login-card">
+          <h2>Welcome Back</h2>
+          <p class="login-subtitle">Log in to continue</p>
+          <div class="login-message" id="login-message"></div>
+          <form id="login-form">
+            <label for="login-email">Email</label>
+            <input type="email" id="login-email" required placeholder="you@example.com" />
+
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" required placeholder="********" />
+
+            <button type="submit" class="button login-button">Log In</button>
+          </form>
+
+          <div class="login-actions">
+            <button type="button" class="link-button" id="forgot-password-button">Forgot password?</button>
+            <button type="button" class="button login-button secondary" id="open-create-account">Create Account</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Messages Section -->
+    <section id="messages-section" class="content-section">
+      <div class="person-selector">
+        <button class="button person-selector-button active-person" id="kyle-selector-msg">Kyle</button>
+        <button class="button person-selector-button" id="kelly-selector-msg">Kelly</button>
+      </div>
+      <div class="chat-container">
+        <h2 class="chat-header">Kyle chatting...</h2>
+
+        <div class="chat-messages" id="messages-chat-messages">
+        </div>
+
+        <form class="chat-input-form">
+          <input type="text" class="chat-input" id="messages-chat-input" required placeholder="Type here, Kyle..." />
+          <button type="submit" class="button send-button">Send</button>
+        </form>
+        <button class="button clear-chat-button" id="messages-clear-btn">Clear Chat</button>
+      </div>
+    </section>
+
+    <!-- Profile & Filters Section -->
+    <section id="profile-section" class="content-section">
+      <div class="app-container">
+        <div class="combined-layout">
+          <!-- Left Side - Profile Builder -->
+          <div class="profile-section-left">
+            <div class="chat-container">
+              <div class="grid-layout">
+                <!-- Left Column - Form -->
+                <div class="form-column">
+                  <h2 style="color: #fff; margin-bottom: 1em;">Build Your Profile</h2>
+                  
+                  <div class="form-group">
+                    <label>Name</label>
+                    <input 
+                      type="text" 
+                      id="name"
+                      class="chat-input" 
+                      placeholder="Enter your name"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label>Date of Birth</label>
+                    <div class="dob-selectors">
+                      <select id="dob-day" class="chat-input dob-select">
+                        <option value="">Day</option>
+                      </select>
+                      <select id="dob-month" class="chat-input dob-select">
+                        <option value="">Month</option>
+                        <option value="01">January</option>
+                        <option value="02">February</option>
+                        <option value="03">March</option>
+                        <option value="04">April</option>
+                        <option value="05">May</option>
+                        <option value="06">June</option>
+                        <option value="07">July</option>
+                        <option value="08">August</option>
+                        <option value="09">September</option>
+                        <option value="10">October</option>
+                        <option value="11">November</option>
+                        <option value="12">December</option>
+                      </select>
+                      <select id="dob-year" class="chat-input dob-select">
+                        <option value="">Year</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label>Height</label>
+                    <input 
+                      type="text" 
+                      id="height"
+                      class="chat-input" 
+                      placeholder="e.g., 5'8&quot; or 173cm"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label>Likes</label>
+                    <input 
+                      type="text" 
+                      id="likes"
+                      class="chat-input" 
+                      placeholder="e.g., hiking, cooking, music"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label>Body Style</label>
+                    <div class="tag-container" id="body-style-tags">
+                      <!-- Body style tags will be generated here -->
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label>Looking For</label>
+                    <div class="tag-container" id="looking-for-tags">
+                      <!-- Looking for tags will be generated here -->
+                    </div>
+                  </div>
+
+                  <div id="error-message" class="error-message" style="display: none;"></div>
+                </div>
+
+                <!-- Right Column - Bio and Profile Card -->
+                <div class="profile-column">
+                  <div class="bio-section">
+                    <label>Anything else you want people to know before meeting IRL?</label>
+                    <textarea 
+                      id="bio"
+                      class="chat-input bio-textarea"
+                      placeholder="Tell us about yourself"
+                    ></textarea>
+                  </div>
+
+                  <div class="profile-card">
+                    <h3>My Bio</h3>
+
+                    <div id="profile-display" class="profile-display">
+                      <!-- Profile content will be displayed here -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side - Filters -->
+          <div class="filters-section-right">
+            <div class="filter-card">
+              <div class="filter-title">Who would you like to date?</div>
+
+              <p id="whoError" class="error-text">Please select at least one option</p>
+
+              <div class="toggle-row">
+                <input type="checkbox" id="whoAll">
+                <p style="margin:0;">I'm open to dating everyone</p>
+              </div>
+
+              <div class="checkbox-group">
+                <label><input type="checkbox" id="whoMen"> Men</label>
+                <label><input type="checkbox" id="whoWomen"> Women</label>
+                <label><input type="checkbox" id="whoNB"> Nonbinary people</label>
+              </div>
+            </div>
+
+            <div class="filter-card">
+              <div class="filter-title">What's their age?</div>
+
+              <p id="ageText" class="range-values">Between 18 and 50</p>
+
+              <div class="dual-range">
+                <input id="ageMin" type="range" min="18" max="80" value="18">
+                <input id="ageMax" type="range" min="18" max="80" value="50">
+              </div>
+
+              <div class="toggle-row">
+                <input type="checkbox" id="ageFlex">
+                <p style="margin:0;">See people ±2 years if I run out</p>
+              </div>
+            </div>
+
+            <div class="filter-card">
+              <div class="filter-title">How far away are they?</div>
+
+              <p id="distText" class="range-values">Within 30 km</p>
+
+              <div class="single-range">
+                <input id="distance" type="range" min="0" max="100" value="30">
+              </div>
+            </div>
+
+            <div class="filter-card">
+              <div class="filter-title">What's their education level?</div>
+
+              <div class="checkbox-group">
+                <label><input type="checkbox" id="ed1"> High school</label>
+                <label><input type="checkbox" id="ed2"> College</label>
+                <label><input type="checkbox" id="ed3"> Undergraduate degree</label>
+                <label><input type="checkbox" id="ed4"> Postgraduate degree</label>
+                <label><input type="checkbox" id="ed5"> PhD</label>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Combined Save Button -->
+        <div style="text-align: center; margin-top: 2em;">
+          <button id="save-all-button" class="apply-btn" style="font-size: 1.2em; padding: 1em 3em;">
+            Save Profile & Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <script src="app.js"></script>
+
+    <!-- Create Account Modal -->
+    <div class="modal-overlay" id="account-modal">
+      <div class="modal-content">
+        <button type="button" class="modal-close" id="close-account-modal">&times;</button>
+        <h3>Create Account</h3>
+        <form id="create-account-form">
+          <label for="create-email">Email</label>
+          <input type="email" id="create-email" required placeholder="you@example.com" />
+
+          <label for="create-password">Password</label>
+          <input type="password" id="create-password" required placeholder="********" />
+
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" required placeholder="********" />
+
+          <button type="submit" class="button login-button">Create Account</button>
+        </form>
+        <div class="login-message" id="create-account-message"></div>
+      </div>
+    </div>
+  </body>
+</html>
